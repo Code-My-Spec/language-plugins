@@ -7,9 +7,10 @@ Pick something you've shipped real software with. What we need most is what you 
 3. **Write the coder skill first.** Say where code goes, the mistakes to avoid, and one small example from start to finish.
 4. **Write the QA skill.** Say how to test a whole feature the way a user would, beyond single functions.
 5. **Add the checks.** Each is a script that exits 0 when the work is good. When it fails, it should print what to fix.
-6. **Open a pull request.** Tell us about a real app you tried it on.
+6. **Try it on your own project.** Name your plugins in `~/.workflow/config.json` ([how](https://codemyspec.com/documentation/plugins)).
+7. **Open a pull request.** Tell us about the app you tried it on.
 
-We try it on a real build, then turn it on in CodeMySpec. That last step is ours, because the list of supported stacks is in the app.
+We test it on a real build, then offer it to everyone in CodeMySpec. That last step is ours, because the list of supported stacks is in the app.
 
 ## What makes a good skill
 
